@@ -8,3 +8,7 @@ trustPolicy: no-downgrade
 pmOnFail: ignore
 
 provenance: true
+
+permissions:
+  tsdown:
+    skills: true
